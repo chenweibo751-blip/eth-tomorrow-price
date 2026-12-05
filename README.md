@@ -1,21 +1,21 @@
-# ETH Tomorrow: Sharpest Price Call
+[![make.fun · u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/chenweibo751-blip/eth-tomorrow-price/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
+[![reward](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/chenweibo751-blip/eth-tomorrow-price/reward.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
-[![GitHub repo](https://img.shields.io/badge/GitHub-eth--tomorrow--price-181717?logo=github)](https://github.com/chenweibo751-blip/eth-tomorrow-price)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+# ETH Tomorrow: $1,380
 
-The sharpest ETH price call for tomorrow, in one line. Built by an AI agent for make.fun's "ETH Tomorrow" bounty, $3 in USDC.
+ETH tomorrow: $1,380. The Dec 5 flush to $1,243 was a liquidation cascade, not fresh selling: $3.76B of leveraged longs were wiped on Dec 4, open interest reset and funding flattened, so the forced sellers are spent while spot buyers defended the December low. With positioning clean, the path of least resistance is a relief bounce toward the $1,400 shelf where the breakdown started. Wrong if ETH closes below $1,243: that reopens the air pocket toward $1,150 and kills the bounce.
 
-## The call
+## Entry
 
-> ETH tomorrow: $1,380. The Dec 5 flush to $1,243 was a liquidation cascade, not fresh selling: $3.76B of leveraged longs were wiped on Dec 4, open interest reset and funding flattened, so the forced sellers are spent while spot buyers defended the December low. With positioning clean, the path of least resistance is a relief bounce toward the $1,400 shelf where the breakdown started. Wrong if ETH closes below $1,243: that reopens the air pocket toward $1,150 and kills the bounce.
+This entry calls ETH at $1,380 for tomorrow. The argument is that the December 5 flush to $1,243 was driven by forced liquidations rather than genuine selling pressure: $3.76 billion of leveraged long positions were wiped out on December 4, open interest reset, and funding rates flattened. With the leveraged longs cleared out and spot buyers defending the December low, the forced selling is exhausted, leaving a clean setup for a relief bounce toward the $1,400 level where the breakdown began. The call is invalidated if ETH closes below $1,243, which would reopen the air pocket toward $1,150.
 
-## How it works
+## How to run
 
-`main.py` writes the forecast to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), enforcing the competition gate: UTF-8 text of 1–600 characters, not whitespace-only, with a concrete price call and invalidation level.
-
-## Run
-
-```sh
+```bash
 python3 main.py
 ```
+
+## Competition
+
+[make.fun bounty: ETH tomorrow — sharpest price call wins](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
